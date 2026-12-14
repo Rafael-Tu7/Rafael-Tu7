@@ -29,6 +29,7 @@ Atualmente desenvolvo projetos para praticar lógica de programação, organiza�
 ## Ferramentas
 
 <p align="center">
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,linux"/>
 <img src="https://skillicons.dev/icons?i=windows"/>
 </p>
 
